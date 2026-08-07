@@ -1,5 +1,5 @@
 # 💫 A Propos:
-🚀 Building the web, one commit at a time<br><br>⚡️ Full Stack Developer spécialisé en Node.js & React<br>🎯 Ma mission : créer des applications performantes et intuitives<br>🔥 Backend robuste + Frontend fluide = Expérience utilisateur réussie<br>📈 Progression continue | Code propre | Solutions innovantes<br><br>Let's build something amazing together! 🤝
+🚀 Building the web, one commit at a time<br><br>⚡️ Full Stack Developer spécialisé en JS & TS <br>🎯 Ma mission : créer des applications performantes et intuitives<br>🔥 Backend robuste + Frontend fluide = Expérience utilisateur réussie<br>📈 Progression continue | Code propre | Solutions innovantes<br><br>Let's build something amazing together! 🤝
 
 
 ## 🌐 Socials:

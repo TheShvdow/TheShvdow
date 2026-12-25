@@ -1,23 +1,23 @@
 
 <div align="center">
 
-<!-- ==================== HERO BANNER ==================== -->
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0f172a,50:312e81,100:0ea5e9&text=IDRISSA%20WADE&fontColor=ffffff&fontSize=55&fontAlignY=45&desc=Fullstack%20Developer%20%7C%20Tech%20Entrepreneur&descAlignY=65&descSize=18&descColor=94a3b8&animation=fadeIn"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:e0f2fe,50:bfdbfe,100:7dd3fc&text=IDRISSA%20WADE&fontColor=0f172a&fontSize=55&fontAlignY=45&desc=Fullstack%20Developer%20%7C%20Tech%20Entrepreneur&descAlignY=65&descSize=18&descColor=334155&animation=fadeIn"
-  />
-  <img
-    src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0f172a,50:312e81,100:0ea5e9&text=IDRISSA%20WADE&fontColor=ffffff&fontSize=55&fontAlignY=45&desc=Fullstack%20Developer%20%7C%20Tech%20Entrepreneur&descAlignY=65&descSize=18&animation=fadeIn"
-    width="100%"
-    alt="Idrissa Wade - Fullstack Developer and Tech Entrepreneur"
-  />
-</picture>
-
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0f172a,50:312e81,100:0ea5e9&text=IDRISSA%20WADE&fontColor=ffffff&fontSize=55&fontAlignY=45&desc=Fullstack%20Developer%20%7C%20Tech%20Entrepreneur&descAlignY=65&descSize=18&animation=fadeIn"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:e0f2fe,50:bfdbfe,100:7dd3fc&text=IDRISSA%20WADE&fontColor=0f172a&fontSize=55&fontAlignY=45&desc=Fullstack%20Developer%20%7C%20Tech%20Entrepreneur&descAlignY=65&descSize=18&animation=fadeIn"
+    />
+    <img
+      src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0f172a,50:312e81,100:0ea5e9&text=IDRISSA%20WADE&fontColor=ffffff&fontSize=55&fontAlignY=45&desc=Fullstack%20Developer%20%7C%20Tech%20Entrepreneur&descAlignY=65&descSize=18&animation=fadeIn"
+      width="100%"
+      alt="Idrissa Wade - Fullstack Developer and Tech Entrepreneur"
+    />
+  </picture>
+</div>
 <br/>
 
 <!-- ==================== TYPING ANIMATION ==================== -->
